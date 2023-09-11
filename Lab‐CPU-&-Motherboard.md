@@ -1,0 +1,1 @@
+The lab was fairly simple. While I was going through it there weren't many issues I came across. The only part that I had an issue with was looking up a different product cpu, I had an issue with it because I couldn't find the cores for the product I was looking at so I just wrote N/A.

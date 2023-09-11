@@ -1,0 +1,1 @@
+While looking through the chapter for the terms there were only a few that I actually somewhat knew what they meant. I knew what GPU was and I have heard of CPU and Cache. All of the other terms I had never heard before.

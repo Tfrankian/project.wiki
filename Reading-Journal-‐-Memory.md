@@ -1,0 +1,1 @@
+While going through the work I didn't understand any of the terms at first but after finishing it I was able to understand most of it.

@@ -1,0 +1,3 @@
+This lab was about how to work a CPU and what commands do what. During the lab, we went over what steps move data to different memory ports. We just went over the basics of how the process works as we are all still learning how this works.
+
+While doing the lab I had no clue what I was doing, but the instructions were very easy to follow and helped me learn what to do. Now that the lab is done I feel comfortable doing it on my own, I will need some help but for the most part, I could do it on my own. I did struggle with it but once I got help I immediately understood what I needed to do. 

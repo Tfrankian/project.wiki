@@ -1,0 +1,3 @@
+For this lab, we had to download two software one was to look at all the processes on the computer and the other was to make sure we knew how to find a process in that software along with where to find the threads. We also had to pick our own process to find and I chose Notepad.
+
+During the lab, I didn't come across any issues I was able to get it done in a timely manner as the instructions were very straightforward. 

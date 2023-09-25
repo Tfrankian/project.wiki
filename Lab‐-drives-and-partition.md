@@ -1,0 +1,3 @@
+for this lab our goal was to gain experience accessing the tools used to set up, examine, and fix drive volumes and file systems. during the lab we used disk management and cmd to help us get the work done. When using disk management it was used to find the drives and figure out what type they were. When we used cmd it was to find the list of all the disks on the computer and to figure out if it was a boot disk or not. We also used it to figure out what the allocation on the computer was and what the max on the computer would be. 
+
+When doing the lab I didn't come across many issues with the mechanics themselves. I did have issues finding where the answers to the questions were. Overall I think this was a pretty easy lab and it helped me understand the topic even more.

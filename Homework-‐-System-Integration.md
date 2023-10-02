@@ -1,0 +1,2 @@
+For the homework we had to use https://www.newegg.com/tools/power-supply-calculator/ to calculate how watts work for a computer, I switched multiple parts to mess around with it more then it said to just to test.
+Overall the homework was very easy. I also found it interesting to see roughly how many watts my PC at home uses.

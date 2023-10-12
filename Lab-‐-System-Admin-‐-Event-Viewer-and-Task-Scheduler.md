@@ -1,0 +1,3 @@
+1. explain how someone would use task scheduler maliciously? Someone may use task scheduler maliciously by setting up a program that could take info or to put malware onto the computer to run once someone leaves their computer.
+
+2. How might the Event Viewer be useful when investigating a security incident? Event manager might be useful if you think someone has hacked into your computer. This is because you would be able to check all of the security issues that happened recently.

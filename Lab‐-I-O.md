@@ -1,0 +1,3 @@
+For this lab the goal was to learn about I/O processes. during the lab we went over how to use device manager and the performance monitor. Overall this lab seemed like it was going over the basics of I/O.
+
+While doing the lab I had never done anything like this before but the instructions made it very easy to do the lab. After following the instructions and finishing the lab I feel way more confident in doing the work on my own, I think I would still need some help to do it but for the most part I feel confident. For the parts that I did need help on once I got it I was able to do it easily. 

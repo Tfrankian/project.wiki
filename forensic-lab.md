@@ -1,0 +1,2 @@
+For this lab we used Kali to complete our lab. we worked with fls and fcat commands which were pretty easy to understand. We started off by downloading a file that contained all of the necessary files/images to complete the lab. after that is when we started to use the fls and fcat commands. we used them to export files to see what they were.
+Over all this lab was pretty easy. I didn't have too many issues with the lab expect when we first had to export the files. I was confused on what command I had to use but once I figured it out the rest of the lab was smooth sailing.

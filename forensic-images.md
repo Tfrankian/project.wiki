@@ -1,0 +1,3 @@
+1. A forensic image is a copy of a physical storage. It has all of the files that a normal file has. It also has access to deleted files and anything left around. 
+2. Proprietary forensic image file format that us used to store and analyze data from computers, phones, laptops, and anything like those. They feature encryption, compression, and metadata storage. Raw forensic image format is used to crate a copy of a storage device. It captures every piece of data without compressing it.
+3. A write-blocker is a hardware/software used to prevent any write commands. it is used to insure the integrity of any sort of evidence. when using it with a hard disk the write-blocker acts as a middle man, it allows things to be read but not written.

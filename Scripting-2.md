@@ -1,0 +1,2 @@
+For this lab we used bash and python in linux. We started off making a nano with a configuration that would help us later. After that we used the configuration to display the weather from a link that was provided. Continuing on we used the command another bash to see if a file existed. Then we finished the lab by using python to translate to pig latin.
+Overall the lab we pretty easy. I can across a few challenges but was able to resolve them by asking what I was supposed to do.

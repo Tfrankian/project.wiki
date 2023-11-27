@@ -1,0 +1,1 @@
+1. Client-Server architecture is a system that hosts, delivers, and manages most of the resources and services that the client requests. 

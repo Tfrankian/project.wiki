@@ -1,1 +1,2 @@
-In this lab I used the windows VM and Ubuntu VM 
+In this lab I used the windows VM and Ubuntu VM. We started by looking up the domain names for Champlain college. Then we checked to see if both IP address matched with been while using two prompts. After that we used commands to check the traffic from different websites. Next we looked up the hostname. We ended by finding out IP address on the Ubuntu VM and opening the web browser with the IP.
+Overall the lab wasn't too difficult. I was able to get it done before class ended. While doing it I also came across only a few issues that were easily fixed once I asked for help. This lab was pretty fun to do as well. 
